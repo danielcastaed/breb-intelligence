@@ -97,3 +97,17 @@ fecha,panel,categoria,cantidad,porcentaje
 2026-11-22,tipo_de_llave,Documento de identidad,15679849,13.07
 2026-11-22,tipo_de_llave,Correo electrónico,10710535,8.93
 2026-11-22,tipo_de_llave,Código de comercio,4692099,3.91
+2026-11-29,cliente,Persona Natural,32408449,88.68
+2026-11-29,cliente,Persona Jurídica,4136962,11.32
+2026-11-29,llaves_por_tipo_de_cliente,Persona Natural,112712535,93.47
+2026-11-29,llaves_por_tipo_de_cliente,Persona Jurídica,7871278,6.53
+2026-11-29,medio_de_pago,Cuenta de ahorros,41727553,55.19
+2026-11-29,medio_de_pago,Depósito de bajo monto,32873986,43.48
+2026-11-29,medio_de_pago,Depósitos ordinarios,541937,0.72
+2026-11-29,medio_de_pago,Cuenta corriente,458121,0.61
+2026-11-29,medio_de_pago,Depósito bajo monto inclusivo,2,0.0
+2026-11-29,tipo_de_llave,Alfanumérica,66397514,55.06
+2026-11-29,tipo_de_llave,Celular,22948028,19.03
+2026-11-29,tipo_de_llave,Documento de identidad,15735154,13.05
+2026-11-29,tipo_de_llave,Correo electrónico,10764552,8.93
+2026-11-29,tipo_de_llave,Código de comercio,4738565,3.93

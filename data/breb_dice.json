@@ -1,11 +1,11 @@
 {
  "fuente": "Reporte DICE de BanRep (Power BI público: indicadores-dice)",
- "corte": "2026-11-22",
+ "corte": "2026-11-29",
  "nota": "Indicadores construidos con el total de llaves activas y bloqueadas (nota del propio reporte).",
  "totales": {
-  "llaves": 119927973,
-  "medios_de_pago": 75474069,
-  "clientes": 36482535,
+  "llaves": 120583813,
+  "medios_de_pago": 75601599,
+  "clientes": 36545411,
   "llaves_por_medio": 1.6,
   "llaves_por_cliente": 3.3,
   "medios_por_cliente": 2.1
@@ -13,59 +13,59 @@
  "tipos_de_llave": [
   [
    "Alfanumérica",
-   65.96,
-   55.0,
-   65956471
+   66.4,
+   55.06,
+   66397514
   ],
   [
    "Celular",
-   22.89,
-   19.09,
-   22889019
+   22.95,
+   19.03,
+   22948028
   ],
   [
    "Documento de identidad",
-   15.68,
-   13.07,
-   15679849
+   15.74,
+   13.05,
+   15735154
   ],
   [
    "Correo electrónico",
-   10.71,
+   10.76,
    8.93,
-   10710535
+   10764552
   ],
   [
    "Código de comercio",
-   4.69,
-   3.91,
-   4692099
+   4.74,
+   3.93,
+   4738565
   ]
  ],
  "medios_de_pago": [
   [
    "Cuenta de ahorros",
-   41.52,
-   55.01,
-   41516868
+   41.73,
+   55.19,
+   41727553
   ],
   [
    "Depósito de bajo monto",
-   32.99,
-   43.72,
-   32994969
+   32.87,
+   43.48,
+   32873986
   ],
   [
    "Depósitos ordinarios",
-   0.51,
-   0.67,
-   505122
+   0.54,
+   0.72,
+   541937
   ],
   [
    "Cuenta corriente",
    0.46,
    0.61,
-   457108
+   458121
   ],
   [
    "Depósito bajo monto inclusivo",
@@ -77,26 +77,26 @@
  "medios_de_pago_nota": "Categorías y cantidades tal como las publica el reporte (etiqueta de cada sector del gráfico).",
  "clientes": {
   "naturales": [
-   32.39,
-   88.78,
-   32389957
+   32.41,
+   88.68,
+   32408449
   ],
   "juridicas": [
-   4.09,
-   11.22,
-   4092578
+   4.14,
+   11.32,
+   4136962
   ]
  },
  "llaves_por_tipo_de_cliente": {
   "naturales": [
-   112.49,
-   93.79,
-   112486436
+   112.71,
+   93.47,
+   112712535
   ],
   "juridicas": [
-   7.44,
-   6.21,
-   7441537
+   7.87,
+   6.53,
+   7871278
   ]
  }
 }
