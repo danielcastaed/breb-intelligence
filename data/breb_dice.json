@@ -1,11 +1,11 @@
 {
  "fuente": "Reporte DICE de BanRep (Power BI público: indicadores-dice)",
- "corte": "2026-11-29",
+ "corte": "2026-12-06",
  "nota": "Indicadores construidos con el total de llaves activas y bloqueadas (nota del propio reporte).",
  "totales": {
-  "llaves": 120583813,
-  "medios_de_pago": 75601599,
-  "clientes": 36545411,
+  "llaves": 121238252,
+  "medios_de_pago": 75719836,
+  "clientes": 36605386,
   "llaves_por_medio": 1.6,
   "llaves_por_cliente": 3.3,
   "medios_por_cliente": 2.1
@@ -13,59 +13,59 @@
  "tipos_de_llave": [
   [
    "Alfanumérica",
-   66.4,
-   55.06,
-   66397514
+   66.94,
+   55.21,
+   66938600
   ],
   [
    "Celular",
-   22.95,
-   19.03,
-   22948028
+   23.02,
+   18.99,
+   23020685
   ],
   [
    "Documento de identidad",
-   15.74,
-   13.05,
-   15735154
+   15.73,
+   12.97,
+   15728624
   ],
   [
    "Correo electrónico",
-   10.76,
-   8.93,
-   10764552
+   10.78,
+   8.89,
+   10782661
   ],
   [
    "Código de comercio",
-   4.74,
+   4.77,
    3.93,
-   4738565
+   4767682
   ]
  ],
  "medios_de_pago": [
   [
    "Cuenta de ahorros",
-   41.73,
-   55.19,
-   41727553
+   41.91,
+   55.35,
+   41907675
   ],
   [
    "Depósito de bajo monto",
-   32.87,
-   43.48,
-   32873986
+   32.78,
+   43.29,
+   32782269
   ],
   [
    "Depósitos ordinarios",
-   0.54,
-   0.72,
-   541937
+   0.57,
+   0.75,
+   570567
   ],
   [
    "Cuenta corriente",
    0.46,
    0.61,
-   458121
+   459323
   ],
   [
    "Depósito bajo monto inclusivo",
@@ -77,26 +77,26 @@
  "medios_de_pago_nota": "Categorías y cantidades tal como las publica el reporte (etiqueta de cada sector del gráfico).",
  "clientes": {
   "naturales": [
-   32.41,
-   88.68,
-   32408449
+   32.44,
+   88.62,
+   32438303
   ],
   "juridicas": [
-   4.14,
-   11.32,
-   4136962
+   4.17,
+   11.38,
+   4167083
   ]
  },
  "llaves_por_tipo_de_cliente": {
   "naturales": [
-   112.71,
-   93.47,
-   112712535
+   113.01,
+   93.21,
+   113006966
   ],
   "juridicas": [
-   7.87,
-   6.53,
-   7871278
+   8.23,
+   6.79,
+   8231286
   ]
  }
 }
